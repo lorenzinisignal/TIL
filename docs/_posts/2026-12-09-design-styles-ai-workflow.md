@@ -22,6 +22,7 @@ date: 2026-12-09 14:40:00 +0900
 | Ikat (이카트) | 보헤미안 인테리어 쿠션, 리조트 패션 원단 | 직조 전 실을 묶어 염색하기 때문에 패턴의 경계선이 깃털처럼 미세하게 번져 보이는 기하학 문양. (ikat textile pattern, blurred edges, woven geometric) | [The Met 이카트 전시 아카이브](<https://www.metmuseum.org/exhibitions/listings/2006/ikat-textiles>) |
 | Meander / Greek Key (미앤더) | 베르사체(Versace) 테두리, 고대 신전·도자기 | 하나의 선이 직각으로 꺾이며 끊임없이 이어지는 고대 그리스식 기하학 테두리(뇌문). (greek key border, meander geometric motif, classical) | [Wikipedia (도판 및 건축 예시)](<https://en.wikipedia.org/wiki/Meander_%28art%29>) |
 | Acanthus (아칸서스) | 고전 건축 기둥 머리, 앤티크 거울 프레임, 상장 테두리 | 지중해 식물 아칸서스의 잎이 역동적으로 굽이치며 감아 올라가는 고전 조각·장식 모티프. (acanthus leaf ornament, classical relief, scrolling foliage) | [Britannica (고전 장식 해설)](<https://www.britannica.com/art/acanthus-ornamental-motif>) |
+{: .design-reference-table tabindex="0" aria-label="패턴과 텍스타일 스타일" }
 
 ### ② 공예·표면 장식 & 텍스처 계열
 
@@ -35,6 +36,7 @@ date: 2026-12-09 14:40:00 +0900
 | Marquetry (마케트리) | 고급 앤티크 가구, 롤스로이스 차량 내부 우드 트림 | 색과 나뭇결이 다른 얇은 목재(베니어) 조각을 퍼즐처럼 맞춰 기하학·회화 무늬를 만드는 기법. (wood marquetry, geometric veneer inlay, craftsmanship) | [Britannica (목재 상감 해설)](<https://www.britannica.com/art/marquetry>) · [The Met 소장품](<https://www.metmuseum.org/art/collection/search/909995>) |
 | Zellige (젤리지) / Azulejo (아줄레주) | 트렌디한 카페 벽면, 지중해풍 패키지 | 젤리지는 모로코의 전통 유약 타일, 아줄레주는 이베리아반도의 채색 타일입니다. 포르투갈의 청화 타일이 대표적인 예입니다. (moroccan zellige tile, iridescent glaze / portuguese azulejo blue tile) | Zellige: [Wikipedia](<https://en.wikipedia.org/wiki/Zellij>) / Azulejo: [Britannica](<https://www.britannica.com/art/azulejo>) · [The Met 칼럼](<https://www.metmuseum.org/perspectives/penafiels-azulejos-and-cellars>) |
 | Kintsugi (킨츠기) | 럭셔리 브랜드 캠페인, 3D 추상 아트워크 | 깨진 도자기의 틈을 옻칠과 금가루로 이어 붙여 결함과 균열을 황금빛 장식으로 승화한 미학. (kintsugi ceramic, gold lacquer seams, wabi-sabi) | [Britannica (기법·미학 해설)](<https://www.britannica.com/art/kintsugi-ceramics>) |
+{: .design-reference-table tabindex="0" aria-label="공예와 표면 장식 스타일" }
 
 ### ③ 인쇄·그래픽·회화 기법 계열
 
@@ -45,6 +47,7 @@ date: 2026-12-09 14:40:00 +0900
 | Mezzotint (메조틴트) / Stippling (스티플링) | 지폐 초상화, 크래프트 맥주·와인 라벨, 식물 도감 | 메조틴트는 벨벳처럼 부드럽고 깊은 흑백 동판화, 스티플링은 수많은 점의 밀도로 명암을 내는 점묘 기법. (mezzotint engraving, velvety dark tones / botanical stippling ink illustration) | Mezzotint: [The Met 에세이](<https://www.metmuseum.org/essays/the-printed-image-in-the-west-mezzotint>) / Stippling: [Wikipedia](<https://en.wikipedia.org/wiki/Stipple_engraving>) |
 | Risograph (리소그래프) | 독립출판 포스터, 트렌디한 F&B 브랜드 일러스트 | 별색 잉크를 색마다 겹쳐 찍는 인쇄 방식. 미세한 망점과 색판이 살짝 어긋나는 정합 오차(misregistration)가 특유의 질감을 만듭니다. (risograph print, halftone grain, overprint misregistration) | [Wikipedia (공정·잉크 구조)](<https://en.wikipedia.org/wiki/Risograph>) · [V&A 블로그 사례](<https://www.vam.ac.uk/blog/dundee/gabriella-marcella-the-power-of-printing>) |
 | Suminagashi (스미나가시) / Ebru (에브루) | 고급 양장본 면지, 뷰티 브랜드 패키지 패턴 | 물 위에 먹이나 물감을 띄워 붓으로 결을 만든 뒤 종이에 옮겨 찍는 전통 수면 마블링 기법. (suminagashi ink marbling, fluid organic swirls) | Suminagashi: [The Met 시연·해설](<https://www.metmuseum.org/perspectives/playing-with-paper>) / Ebru: [The Met 마블링 아카이브](<https://www.metmuseum.org/perspectives/marbled-paper>) · [UNESCO 무형유산](<https://ich.unesco.org/en/RL/ebru-turkish-art-of-marbling-00644>) |
+{: .design-reference-table tabindex="0" aria-label="인쇄와 그래픽 기법" }
 
 ## 2. 예시를 찾아볼 수 있는 아카이브
 
@@ -111,6 +114,7 @@ date: 2026-12-09 14:40:00 +0900
 | Mezzotint / Stippling | 메조틴트 / 스티플링 | 인쇄·그래픽 | 모노크롬, 동판화, 점묘, 정밀선화 | 지폐 초상화, 크래프트 맥주·와인 라벨, 식물 도감 | 메조틴트는 벨벳처럼 깊은 흑백 동판화, 스티플링은 점의 밀도로 명암을 내는 점묘 기법 | mezzotint engraving, velvety dark tones, botanical stippling ink illustration | [참고 자료](<https://www.metmuseum.org/essays/the-printed-image-in-the-west-mezzotint>) |
 | Risograph | 리소그래프 | 인쇄·그래픽 | 인쇄기법, 망점·그레인, 레트로, 컬러풀 | 독립출판 포스터, 트렌디한 F&B 브랜드 일러스트 | 별색 잉크를 색마다 겹쳐 찍는 인쇄 방식. 미세한 망점과 색판이 살짝 어긋나는 정합 오차(misregistration)가 특유의 질감을 만듭니다 | risograph print, halftone grain, overprint misregistration | [참고 자료](<https://en.wikipedia.org/wiki/Risograph>) |
 | Suminagashi / Ebru | 스미나가시 / 에브루 | 인쇄·그래픽 | 마블링, 유동적, 동양풍, 지중해·이슬람 | 고급 양장본 면지, 뷰티 브랜드 패키지 패턴 | 물 위에 먹이나 물감을 띄워 결을 만든 뒤 종이에 옮겨 찍는 전통 수면 마블링 기법 | suminagashi ink marbling, ebru marbled paper, fluid organic swirls | [참고 자료](<https://www.metmuseum.org/perspectives/marbled-paper>) |
+{: .design-reference-table .design-reference-index tabindex="0" aria-label="디자인 스타일 19선 통합표" }
 
 ### 4-2. CSV 파일 (Notion / Google Sheets / Excel)
 
