@@ -1,0 +1,15 @@
+title: Today I Learned
+description: 디자인과 웹 개발, AI에 관한 개인 학습 기록
+lang: ko
+url: https://lorenzinisignal.github.io
+baseurl: /TIL
+timezone: Asia/Seoul
+markdown: kramdown
+highlighter: rouge
+permalink: /posts/:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

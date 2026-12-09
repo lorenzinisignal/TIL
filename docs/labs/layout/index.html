@@ -1,0 +1,15 @@
+---
+layout: default
+title: Grid & Flexbox
+permalink: /labs/layout/
+---
+<header class="page-heading"><a class="text-link" href="{{ '/labs/' | relative_url }}">← Labs</a><p class="eyebrow">LAB 001 · CSS</p><h1>Grid &amp; Flexbox</h1><p class="lede">동일한 요소를 두 레이아웃으로 배치합니다.</p></header>
+<section class="section experiment"><h2>레이아웃 실험</h2>
+<fieldset><legend>배치 방식</legend><label><input type="radio" name="layout" value="grid" checked> Grid</label><label><input type="radio" name="layout" value="flex"> Flexbox</label></fieldset>
+<div class="demo" id="layout-demo" data-layout="grid"><div>01</div><div>02</div><div>03</div><div>04</div><div>05</div></div>
+<pre><code id="layout-code">display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 12px;</code></pre>
+<noscript><p>JavaScript가 꺼져 있어 Grid 예시만 표시됩니다.</p></noscript>
+<p>Grid는 행과 열을 함께 정의하고 Flexbox는 주축을 중심으로 배치합니다.</p>
+<p class="muted">참고: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout">MDN CSS Grid</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout">MDN Flexbox</a></p></section>

@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<section class="hero"><p class="eyebrow">A PERSONAL LEARNING JOURNAL</p><h1>Today I Learned<span>.</span></h1><p class="lede">디자인과 웹 개발, AI에 관해 배우고 탐구하며<br class="wide-break"> 직접 실험한 내용을 기록합니다.</p>
+<div class="tags">{% for cat in site.data.categories %}<a href="{{ '/categories/' | relative_url }}#{{ cat.id }}">{{ cat.name | escape }}</a>{% endfor %}</div></section>
+<section class="section"><div class="section-heading"><h2>Recent notes</h2><a class="text-link" href="{{ '/archive/' | relative_url }}">모든 글 →</a></div>
+{% assign recent = site.posts | slice: 0, 8 %}{% include post-list.html posts=recent %}</section>
+<section class="callout"><div><p class="eyebrow">THE LAB</p><h2>직접 만들어 보기</h2><p class="muted">작은 웹 실험으로 배운 개념을 확인합니다.</p></div><a class="text-link" href="{{ '/labs/' | relative_url }}">Labs 둘러보기 →</a></section>
