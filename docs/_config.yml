@@ -4,6 +4,8 @@ lang: ko
 url: https://lorenzinisignal.github.io
 baseurl: /TIL
 timezone: Asia/Seoul
+# Publication is controlled by merge, not the build server clock.
+future: true
 markdown: kramdown
 highlighter: rouge
 permalink: /posts/:year/:month/:day/:title/
