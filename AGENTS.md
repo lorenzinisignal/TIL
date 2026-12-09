@@ -19,6 +19,7 @@
 - 분류: Design / Development / AI & Tools / Labs / Notes. 대표 분류 하나와 필요한 태그.
 - 짧은 학습 노트도 허용한다. 제목, 핵심 내용, 출처(외부 사실 사용 시)를 기본으로 하고 실습·개인 생각·추가 질문은 필요에 따라 넣는다. 사용자 견해를 지어내지 않는다.
 - Jekyll + Markdown, main의 docs/를 Pages 발행 소스로 계획한다. 미니멀 에디토리얼 + 개발자 노트 방향.
+- 날짜는 한국 시간(Asia/Seoul, +0900) 기준으로 작성한다. 날짜만으로 발행을 예약하지 않는다. 미래 날짜의 게시물도 머지 후 빌드에 포함되므로 미발행 글은 main에 머지하지 않거나 `published: false`를 명시한다.
 - 예정 경로: docs/_posts/YYYY-MM-DD-slug.md, docs/labs/, docs/assets/. 구축 전에는 사용자가 승인한 범위만 작업한다.
 - 라이선스는 별도 승인 전 임의 지정하지 않는다.
 
