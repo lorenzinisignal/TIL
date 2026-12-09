@@ -24,3 +24,9 @@ h1,h2,h3,p{margin-block:0}h1,h2,h3{line-height:1.25;letter-spacing:-.035em}h1{fo
   outline: 3px solid var(--focus);
   outline-offset: 4px;
 }
+
+.prose .design-reference-table th,
+.prose .design-reference-table td {
+  vertical-align: top;
+  word-break: keep-all;
+}
