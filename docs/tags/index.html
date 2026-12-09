@@ -6,4 +6,4 @@ permalink: /tags/
 <header class="page-heading"><p class="eyebrow">EXPLORE</p><h1>Tags</h1><p class="lede">기술과 키워드로 찾아보기</p></header>
 {% assign tags = site.tags | sort %}
 <div class="tags">{% for tag in tags %}<a href="#{{ tag[0] | slugify }}">{{ tag[0] | escape }}</a>{% endfor %}</div>
-{% for tag in tags %}<section class="section" id="{{ tag[0] | slugify }}"><h2>{{ tag[0] | escape }}</h2>{% include post-list.html posts=tag[1] %}</section>{% else %}<p class="muted">아직 등록된 태그가 없습니다.</p>{% endfor %}
+{% for tag in tags %}<section class="section" id="{{ tag[0] | slugify }}"><h2>{{ tag[0] | escape }}</h2>{% assign tag_posts = tag[1] %}{% include post-list.html posts=tag_posts %}</section>{% else %}<p class="muted">아직 등록된 태그가 없습니다.</p>{% endfor %}

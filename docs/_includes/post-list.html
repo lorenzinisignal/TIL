@@ -6,7 +6,7 @@
 <span class="eyebrow">{{ cat.name | default: post.category | escape }}</span>
 <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
 {% if post.description %}<p class="muted">{{ post.description | escape }}</p>{% endif %}
-{% if post.example %}<small class="example">예시 콘텐츠</small>{% endif %}</div><span aria-hidden="true" class="muted">↗</span></li>
+{% if post.example %}<small class="example">예시 콘텐츠</small>{% endif %}</div><span aria-hidden="true" class="muted">→</span></li>
 {% endfor %}
 </ul>
 {% else %}<p class="muted">아직 등록된 글이 없습니다.</p>{% endif %}
