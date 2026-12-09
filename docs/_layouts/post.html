@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="article">
+<a class="text-link" href="{{ '/archive/' | relative_url }}">← 모든 글</a>
+<header class="page-heading">
+{% assign cat = site.data.categories | where: "id", page.category | first %}
+<p class="eyebrow">{{ cat.name | default: page.category | escape }}</p>
+<h1>{{ page.title | escape }}</h1>
+<p class="lede">{{ page.description | escape }}</p>
+<div class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>{% if page.example %}<small class="example">예시 콘텐츠 · 발행 전 검토 대상</small>{% endif %}</div>
+<div class="tags">{% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag | escape }}</a>{% endfor %}</div>
+</header><div class="prose">{{ content }}</div></article>

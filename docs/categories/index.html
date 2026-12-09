@@ -1,0 +1,10 @@
+---
+layout: default
+title: Topics
+permalink: /categories/
+---
+<header class="page-heading"><p class="eyebrow">EXPLORE</p><h1>Topics</h1><p class="lede">주제별 학습 기록</p><div class="tags">{% for cat in site.data.categories %}<a href="#{{ cat.id }}">{{ cat.name | escape }}</a>{% endfor %}</div></header>
+{% for cat in site.data.categories %}
+{% assign posts = site.posts | where: "category", cat.id %}
+<section class="section" id="{{ cat.id }}"><div class="section-heading"><h2>{{ cat.name | escape }}</h2><span class="muted">{{ posts.size }}개</span></div>{% include post-list.html posts=posts %}</section>
+{% endfor %}

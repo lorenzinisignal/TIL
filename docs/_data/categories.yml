@@ -1,0 +1,10 @@
+- id: design
+  name: Design
+- id: development
+  name: Development
+- id: ai-tools
+  name: AI & Tools
+- id: labs
+  name: Labs
+- id: notes
+  name: Notes
