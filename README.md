@@ -16,7 +16,7 @@
 
 - 공통 지침: [AGENTS.md](AGENTS.md)
 - 공개 주소: https://lorenzinisignal.github.io/TIL/
-- Pages 발행 소스: `main` / `docs` (설정 및 실제 배포 확인은 별도)
+- Pages 발행 소스: `main` / `docs`
 - 예시 게시물과 Grid/Flexbox 실습은 유지합니다.
 
 ## 라이선스

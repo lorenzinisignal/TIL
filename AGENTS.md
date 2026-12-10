@@ -14,6 +14,8 @@
 8. 공개 저장소의 브랜치·PR도 공개될 수 있다. 개인정보, 인증정보, 비공개 자료 및 이용 권한 없는 콘텐츠를 올리지 않는다.
 9. 별도 Worklog, WBS, 중복 Drive 문서, 자동 자료 수집·자동 글 생성은 만들지 않는다.
 
+일반 업무·과제의 디자인 산출물 작업 시 [Design & Editorial Standard](design/README.md)를 읽는다.
+
 ## 콘텐츠와 사이트
 - 한국어 중심, 영어 기술 용어 병기.
 - 분류: Design / Development / AI & Tools / Labs / Notes. 대표 분류 하나와 필요한 태그.
@@ -22,8 +24,6 @@
 - 날짜는 한국 시간(Asia/Seoul, +0900) 기준으로 작성한다. 날짜만으로 발행을 예약하지 않는다. 미래 날짜의 게시물도 머지 후 빌드에 포함되므로 미발행 글은 main에 머지하지 않거나 `published: false`를 명시한다.
 - 예정 경로: docs/_posts/YYYY-MM-DD-slug.md, docs/labs/, docs/assets/. 구축 전에는 사용자가 승인한 범위만 작업한다.
 - 라이선스는 별도 승인 전 임의 지정하지 않는다.
-
-- 일반 업무·과제의 디자인 산출물 작업 시 [Design & Editorial Standard](design/README.md)를 읽는다.
 
 ## 작업 및 인수
 조사: 자료와 출처 / 학습: 설명과 실습 / 작성: 게시물 초안 / 개발: 구현 / 검토: 문제와 근거 / 이어서: 기존 PR 인수 / 발행: 발행용 PR 준비.
