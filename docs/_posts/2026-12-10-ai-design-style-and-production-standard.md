@@ -20,9 +20,9 @@ date: 2026-12-10 15:49:00 +0900
 
 | 산출물 | 구현 및 라이브러리 | 관찰된 표현 |
 | --- | --- | --- |
-| [Claude]({{ '/labs/domain-ui-design-systems/claude.html' | relative_url }}) | Tailwind CDN, Lucide 1.89.0 | Slate 계열, Indigo 클래스, rounded-xl 카드 |
-| [Gemini]({{ '/labs/domain-ui-design-systems/gemini.html' | relative_url }}) | Tailwind 3.4.17 CDN, Lucide 0.460.0, Google Fonts | Slate 계열, rounded-xl 카드, Inter 및 Noto Sans KR 서체 선언 |
-| [ChatGPT]({{ '/labs/domain-ui-design-systems/chatgpt.html' | relative_url }}) | 자체 CSS 변수와 내장 JavaScript | 녹색 강조색, system-ui 서체 스택, 모노스페이스 서체 |
+| Claude | Tailwind CDN, Lucide 1.89.0 | Slate 계열, Indigo 클래스, rounded-xl 카드 |
+| Gemini | Tailwind 3.4.17 CDN, Lucide 0.460.0, Google Fonts | Slate 계열, rounded-xl 카드, Inter 및 Noto Sans KR 서체 선언 |
+| ChatGPT | 자체 CSS 변수와 내장 JavaScript | 녹색 강조색, system-ui 서체 스택, 모노스페이스 서체 |
 {: .design-reference-table tabindex="0" aria-label="세 AI 실습의 소스 관찰"}
 
 Claude와 Gemini의 실습은 라이브러리와 회색조, 카드 모서리에서 유사성이 나타났고 ChatGPT의 실습은 구현 방법과 강조색에서 차이가 있었습니다. 각 실습에는 도메인별 화면 구조와 독자적인 콘텐츠도 있으므로, 외형의 일부 유사성이 전체 디자인의 동일함을 뜻하지는 않습니다.
