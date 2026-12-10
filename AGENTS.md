@@ -14,6 +14,8 @@
 8. 공개 저장소의 브랜치·PR도 공개될 수 있다. 개인정보, 인증정보, 비공개 자료 및 이용 권한 없는 콘텐츠를 올리지 않는다.
 9. 별도 Worklog, WBS, 중복 Drive 문서, 자동 자료 수집·자동 글 생성은 만들지 않는다.
 
+일반 업무·과제의 디자인 산출물 작업 시 [Design & Editorial Standard](design/README.md)를 읽는다.
+
 ## 콘텐츠와 사이트
 - 한국어 중심, 영어 기술 용어 병기.
 - 분류: Design / Development / AI & Tools / Labs / Notes. 대표 분류 하나와 필요한 태그.
