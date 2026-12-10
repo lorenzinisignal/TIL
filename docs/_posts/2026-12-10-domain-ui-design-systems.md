@@ -31,7 +31,6 @@ date: 2026-12-10 14:17:00 +0900
 | Financial | Bloomberg Terminal | Launchpad와 다중 정보 작업공간 |
 | Financial | J.P. Morgan Salt | 정보 밀도, 반응형 그리드, 금융 데이터 분석 패턴 |
 | Financial | Goldman Sachs Design System | 공통 금융 UI 구현 원칙; 상세 현행 스펙 미확인 |
-
 {: .design-reference-table tabindex="0" aria-label="조사 대상"}
 
 Google Cloud Console의 구현 규칙과 Material Design 3의 Android 적응형 가이드는 동일한 스펙으로 볼 수 없습니다. Bloomberg는 공개 제품·UX 자료를 참고했고, Goldman Sachs의 현행 디자인 사이트는 원본 조사 간 접근 결과가 달라 공개 여부와 상세 토큰을 확정하지 않았습니다. SAP의 일부 버전별 페이지도 본문 접근이 제한되었습니다.
@@ -47,7 +46,6 @@ Google Cloud Console의 구현 규칙과 Material Design 3의 Android 적응형 
 | Page Header | 업무 객체·상태·액션 | 리소스 식별·운영 범위 | 종목·기간·통화·갱신 시점 |
 | Main | 객체 목록·폼·승인 | 인벤토리·구성·로그 | 숫자 그리드·차트·분석 |
 | 보조 영역 | 목록–객체 상세 | Split Panel·Help Drawer | 연구 패널·호가·다중 페인 |
-
 {: .design-reference-table tabindex="0" aria-label="도메인별 화면 셸 비교"}
 
 탐색 메뉴의 위치나 색상만 달리하면 도메인의 차이를 표현하기 어렵습니다. 예를 들어 Fiori의 Flexible Column Layout은 연관된 객체 페이지를 함께 보여주는 패턴이고, Cloudscape의 Split View는 선택한 리소스의 정보와 목록을 함께 제공하며, Carbon의 UI Shell 우측 패널은 시스템 수준 기능용입니다. 이들을 모두 같은 Right Drawer로 취급하지 않는 것이 중요합니다.
@@ -62,7 +60,6 @@ Google Cloud Console의 구현 규칙과 Material Design 3의 Android 적응형 
 | Detail · Low | 고객 등록 위저드 | 인스턴스 생성·비용 검토 | 포트폴리오 설정 |
 | Dashboard · High | 칸반·SLA 예외 | 지표·경보·로그 | 워치리스트·차트·호가·체결 |
 | Dashboard · Low | 부서별 경영 성과 | 클라우드 비용 분석 | 자산 및 비중 요약 |
-
 {: .design-reference-table tabindex="0" aria-label="18개 화면 조합"}
 
 **목록·탐색 (List / Read)**: 가용 폭을 충분히 사용하고 필터, 정렬, 선택, 일괄 처리와 컨텍스트 미리보기를 고려합니다. 목록과 상세를 함께 볼지, 상세를 하단에 표시할지는 비교할 열의 수와 업무 흐름에 따라 달라집니다.
@@ -80,7 +77,6 @@ Google Cloud Console의 구현 규칙과 Material Design 3의 Android 적응형 
 | J.P. Morgan Salt | High/Medium/Low/Mobile: size-base 20/28/36/44px, spacing-100 4/8/12/16px |
 | SAP Fiori | Cozy/Compact 구분, 일부 테이블의 Condensed. 최신 세부 수치는 본문 미확인 범위를 남김 |
 | Google Cloud·Bloomberg·Goldman Sachs | 공통 행 높이 및 밀도 토큰을 확정할 수 없음 |
-
 {: .design-reference-table tabindex="0" aria-label="공식 밀도 및 토큰 비교"}
 
 Carbon의 값은 테이블 행 높이, Salt의 size-base는 기본 컴포넌트 크기이므로 동일 지표로 비교하지 않습니다. 시뮬레이터의 행 높이, LNB 폭, 폼 최대 너비 등은 공식 수치와 별도의 설계 예시입니다.
