@@ -12,7 +12,7 @@
 - [Design & Editorial Standard](design/README.md): 브랜드에 종속되지 않는 디자인 학습 결과와 일반 업무·과제용 제작 기준을 관리합니다. [Brief](design/brief.md)를 재사용하며 LORENZINI 전용 디자인은 별도로 관리합니다.
 
 ## 현재 상태
-2026-12-10: 블로그 v0.1 구현 및 독립 검토 완료(PR #2 머지), GitHub Pages 개설 사용자 확인, 디자인 시스템 비교 조사 및 실습 발행(PR #6 머지).
+2026-12-10: 블로그 v0.1 구현 및 독립 검토 완료(PR #2 머지), GitHub Pages 개설 사용자 확인, 디자인 시스템 비교 조사 및 실습 발행(PR #6 머지), Design & Editorial Standard v0.2 수립(PR #7 머지) 및 해설 게시물 발행(PR #8 머지).
 
 - 공통 지침: [AGENTS.md](AGENTS.md)
 - 공개 주소: https://lorenzinisignal.github.io/TIL/
